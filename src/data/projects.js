@@ -1,0 +1,4 @@
+export const projects=[
+{name:'Bhansaghar',category:'Restaurant / Food Website',description:'A modern restaurant website designed to deliver an engaging digital food experience.',url:'https://bhansaghar-black.vercel.app/',image:'/images/project-bhansaghar.png',tags:['Live Website','Vercel']},
+{name:'Ngema Universe',category:'Digital / Creative Project',description:'An immersive digital space showcasing my creative identity, digital experiments, and vision for the future.',url:'https://ngemauniverse.vercel.app/',image:'/images/project-universe.png',tags:['Live Website','Vercel']},
+{name:'Ngema Theeng',category:'Personal / Brand Project',description:'A personal digital platform representing ideas, creativity, and personal identity.',url:'https://ngematheeng.vercel.app/',image:'/images/project-ngematheeng.png',tags:['Live Website','Vercel']}];
