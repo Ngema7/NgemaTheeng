@@ -1,4 +1,4 @@
-import {useRef} from 'react';import {Play,ArrowRight,ArrowUpRight} from 'lucide-react';import useGsap from '../hooks/useGsap';import Img from './Img';import {socials} from '../data/socialLinks';
+import {useRef} from 'react';import {Download,ArrowRight,ArrowUpRight} from 'lucide-react';import useGsap from '../hooks/useGsap';import Img from './Img';import {socials} from '../data/socialLinks';
 export default function Hero(){
  const ref=useRef(null);
  useGsap(ref,g=>{const t=g.timeline({defaults:{ease:'power3.out'}});
@@ -15,7 +15,7 @@ export default function Hero(){
    <p className="h-desc mt-6 max-w-[34rem] text-lg leading-snug text-mute">I'm Ngema — a passionate developer crafting modern web experiences, exploring AI & automation, and building for the future.</p>
    <div className="h-cta mt-8 flex flex-wrap items-center gap-4">
     <a href="#projects" className="btn btn-dark">View My Work <ArrowRight size={16}/></a>
-    <a href="#about" className="inline-flex items-center gap-3 text-sm font-semibold min-h-[48px]"><span className="grid h-12 w-12 place-items-center rounded-full border border-ink/20"><Play size={16} fill="currentColor"/></span>Watch Intro</a></div>
+    <a href="/Ngema-Resume.pdf" download="Ngema's Resume.pdf" className="inline-flex items-center gap-3 text-sm font-semibold min-h-[48px]"><span className="grid h-12 w-12 place-items-center rounded-full border border-ink/20"><Download size={16}/></span>Download CV</a></div>
    <ul className="h-soc mt-8 flex gap-3 border-b border-line pb-4 w-fit pr-10">{socials.map(({label,icon:I,href})=><li key={label}><a href={href} aria-label={label} target={href.startsWith('http')?'_blank':undefined} rel="noreferrer" className="grid h-11 w-11 place-items-center rounded-full transition hover:bg-neutral-100"><I size={18}/></a></li>)}</ul>
   </div>
   <div className="relative order-1 mx-auto w-full max-w-[460px] lg:order-2 lg:max-w-none">
